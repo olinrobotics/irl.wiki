@@ -2,35 +2,36 @@
 
 ## Edwin Hardware details
 
-ST-R17 co-worker dinosaur robotic arm
-Website: https://olinrobotics.github.io/edwin/
-Arm Manual: http://strobotics.com/manuals/R17%20manual.pdf
-Head Module Design: 
+ST-R17 co-worker dinosaur robotic arm <br />
+Website: https://olinrobotics.github.io/edwin/ <br />
+Arm Manual: http://strobotics.com/manuals/R17%20manual.pdf <br />
 
 
 ## Troubleshooting
 
 ### Encoder-stepper mismatch
 
- Is the area around the K11R control box and robot arm clear?
- Turn the controller on/off. (Power-cycle the robot)
+* Is the area around the K11R control box and robot arm clear?
+* Turn the controller on/off (Power-cycle the robot)
 
 ### rosrun edwin arm_node.py is stuck at "in block_on_result"
 
- Is the turn-key at the front of the controller set to warm?
- Is the light on the Tripp-Lite serial-usb converter blinking?
- Open a new terminal window and run the command again
+* Is the turn-key at the front of the controller set to warm?
+* Is the light on the Tripp-Lite serial-usb converter blinking?
+* Open a new terminal window and run the command again
  
-### rosrun edwin arm_node.py returns "AttributeError: StArm instance hs no attribute 'cxn'"
+### rosrun edwin arm_node.py returns "AttributeError: StArm instance has no attribute 'cxn'"
 
-  This is a permissions error.
-  Type `groups <YOUR USERNAME>`
-  Are you a member of "dialout"?
-  If not, type `sudo adduser $(whoami) dialout`
-  Type in your password.
+This is a permissions error: <br />
+* Type `groups <YOUR USERNAME>`
+Are you a member of "dialout"? If not:
+* Type `sudo adduser $(whoami) dialout`
+* Type in your password.
 
 ### Controller refuses to turn on
 
- Check the fuses. Two are located in the back of the controller, one is located on the power supply itself. (Where the power cord is plugged in)
+* Check the fuses: <br />
+ * Two are located in the back of the controller
+ * One is located on the power supply itself (Where the power cord is plugged in)
  
-*This Github page is currently under construction. Last edited on 1/29/17 by [L. Zuehsow.](https://github.com/Oktober13)*
+*This Github page is currently under construction. Last edited on 2/24/17 by [C.Novak](https://github.com/ConnorNovak)*
