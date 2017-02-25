@@ -24,4 +24,4 @@ demonstrating a concept of "turns".</p>
 ### Technical Explanation
 *Under Construction*
 
-*This Github page is currently under construction. Last edited on 1/12/17.*
+*This Github page is currently under construction. Last edited on 2/24/17 by [C.Novak](https://github.com/ConnorNovak)*

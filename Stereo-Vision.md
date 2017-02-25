@@ -1,5 +1,10 @@
 # Stereoscopic Vision
 
+### Students
+
+Lydia Zuehsow: lydia.zuehsow@students.olin.edu <br />
+Yoonyoung Cho (Jamie): yoonyoung.cho@students.olin.edu <br />
+
 ### Overview
 
 The goal of this research was to intuitively teach Edwin to recognize and remember objects, thus creating a robust tool for dataset generation. This decreased the amount of time we would need to spend generating datasets of individual objects for any future machine learning.
