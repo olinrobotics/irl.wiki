@@ -33,5 +33,9 @@ Are you a member of "dialout"? If not:
 * Check the fuses: <br />
  * Two are located in the back of the controller
  * One is located on the power supply itself (Where the power cord is plugged in)
+
+###Numeric Overflow from trying to move Edwin to a edge location
+
+* IDK what this is.
  
 *This Github page is currently under construction. Last edited on 2/24/17 by [C.Novak](https://github.com/ConnorNovak)*
