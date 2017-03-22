@@ -5,7 +5,7 @@ The [Olin Robotics Lab](http://olinrobotics.github.io) is working to build a low
 
 ### Handwritten Communication
 
-[![forge_pic](images/writing_thumbnail.png)](https://www.youtube.com/watch?v=HwmvSCOPStg&index=1&list=PLJM0FO8qEb3wIP3sY_EpJsm3OK1juWhqN)
+[![forge_pic](https://github.com/olinrobotics/edwin/blob/master/images/writing_thumbnail.png)](https://www.youtube.com/watch?v=HwmvSCOPStg&index=1&list=PLJM0FO8qEb3wIP3sY_EpJsm3OK1juWhqN)
 
 ### Object Tracking and Recognization
 
