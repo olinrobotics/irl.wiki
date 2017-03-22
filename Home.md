@@ -9,20 +9,20 @@ The [Olin Robotics Lab](http://olinrobotics.github.io) is working to build a low
 
 ### Object Tracking and Recognization
 
-[![track_pic](images/track_thumbnail.png)](https://www.youtube.com/watch?v=wFORJR2kNos&list=PLJM0FO8qEb3wIP3sY_EpJsm3OK1juWhqN&index=2)
+[![track_pic](https://github.com/olinrobotics/edwin/blob/master/images/track_thumbnail.png)](https://www.youtube.com/watch?v=wFORJR2kNos&list=PLJM0FO8qEb3wIP3sY_EpJsm3OK1juWhqN&index=2)
 
 ### Push Cup Game
 <p>Push Cup is a simple game played by one human with Edwin, demonstrating
 Edwin's capability to operate safely within the same physical space as a
 human.</p> [read more](pushcup)
 
-[![cup_pic](images/cup_thumbnail.png)](https://www.youtube.com/watch?v=dPkxl1ZD-vY&list=PLJM0FO8qEb3wIP3sY_EpJsm3OK1juWhqN&index=3)
+[![cup_pic](https://github.com/olinrobotics/edwin/blob/master/images/cup_thumbnail.png)](https://www.youtube.com/watch?v=dPkxl1ZD-vY&list=PLJM0FO8qEb3wIP3sY_EpJsm3OK1juWhqN&index=3)
 
 ### Simon Says
 
 ### Tic Tac Toe
 
-[![tictactoe_pic](images/tictactoe_thumbnail.png)](https://www.youtube.com/watch?v=jjyEv3PJ6AQ&index=4&list=PLJM0FO8qEb3wIP3sY_EpJsm3OK1juWhqN&t=31s)
+[![tictactoe_pic](https://github.com/olinrobotics/edwin/blob/master/images/tictactoe_thumbnail.png)](https://www.youtube.com/watch?v=jjyEv3PJ6AQ&index=4&list=PLJM0FO8qEb3wIP3sY_EpJsm3OK1juWhqN&t=31s)
 
 ## Software Architecture
 *Under Construction*
