@@ -42,4 +42,4 @@ Additionally, the GUI (Pictured below) has 6 other inputs: Route, XYZ, Behavior,
 
 # [Something wrong? Click here.](troubleshooting)
 
-*This Github page is currently under construction. Last edited on 1/29/17 by [C.Novak](https://github.com/ConnorNovak).*
+*This Github page is currently under construction. Last edited on 3/24/17 by [C.Novak](https://github.com/ConnorNovak).*
