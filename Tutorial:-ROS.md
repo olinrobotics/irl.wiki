@@ -10,4 +10,6 @@ To start learning about the basics of ROS, go to [ROS Tutorials](http://wiki.ros
 * [Understanding Nodes](http://wiki.ros.org/ROS/Tutorials/UnderstandingNodes)
 * [Understanding Topics](http://wiki.ros.org/ROS/Tutorials/UnderstandingTopics)
 * [Writing a Simple Publisher and Subscriber (Python)](http://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber%28python%29)
+
+
 If you find language that you don't understand, you can do the tutorials in sequential order as found on the ROS Tutorials page, but these are the most important ones. Also, if you want to unlock more of the immense potential of ROS, feel free to keep reading! As always, if you have questions, check the troubleshooting page, then ask someone! Don't struggle in silence.
