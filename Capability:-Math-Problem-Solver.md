@@ -16,10 +16,10 @@
 #### Part 1: Reading Equation <br />
 Edwin reads text by using the OpenCV library to perform image processing and select the individual letters as contours. In the event that a symbol has more than one line (=, i, %), each line is saved as an individual contour. This means that Edwin is reasonably good at recognizing single-contour symbols (a, 4, +), but currently cannot recognize multi-contour symbols. 
 
-#####1.1: Support Vector Machine <br />
+##### 1.1: Support Vector Machine <br />
 Once the individual contours are selected, they are fed into an SVM, which is a Support Vector Machine, created using OpenCV. An SVM is one method of classification of many different items which takes training data and calculates a hyperplane that divides different samples. Then, for a new piece of data, the SVM determines which grouping the data falls in and classifies the data accordingly.
  For more specific information on SVMS, read the OpenCV documentation article [Introduction to Support Vector Machines](http://docs.opencv.org/2.4/doc/tutorials/ml/introduction_to_svm/introduction_to_svm.html).
-#####1.2: Ambiguous Contour Resolution
+##### 1.2: Ambiguous Contour Resolution
 When defining symbols through individual contours, certain symbols are impossible to find and-or distinguish. For example, an equality sign (=) is characterized as two separate horizontal lines. Individually, this means that all equals signs are labeled as two subtraction signs (-). To fix this problem, the program sorts out "ambiguous contours" as it defines them - any horizontal or vertical lines, as well as dots, are separated out into a separate list of tuples, with a tuple being defined as the contour, the contour's x-position, and the contour's y-position. Because ambiguous symbols are entirely built out of ambiguous contours, looping through the ambiguous contour list and comparing their positions can allow construction of ambiguous symbols. As en example, suppose that a dot is selected. A dot can be part of 5 different ambiguous symbols: a lowercase i (i), an exclamation point (!), a colon (:), a semicolon (;), or a division sign. Each of these symbols is different in some way, so an if-tree will be able to distinguish between them. If another dot has an x-position nearly identical to the chosen dot, and a y-position that is close to the dot, the character is probably a colon. Similar position comparisons can be run on 
 
 #### Part 3: Solving 
