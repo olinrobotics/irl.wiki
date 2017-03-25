@@ -9,22 +9,22 @@
 `sudo ufw enable 50001`
 
 4. Setup a custom wired network for the UR5 robot communication  
-*Edit Connections
-*Add
-*Ethernet
-*Method > Manual
-*Address > 10.253.0.52
-*Netmask > 255.255.255.0
-*Gateway > 10.253.0.1
-*DNS servers > 8.8.8.8
-*Save
+* Edit Connections
+* Add
+* Ethernet
+* Method > Manual
+* Address > 10.253.0.52
+* Netmask > 255.255.255.0
+* Gateway > 10.253.0.1
+* DNS servers > 8.8.8.8
+* Save
 
-5. Connection to UR5 through direct ethernet connection
+5. Connection to UR5 through direct ethernet connection  
 
-6. Launch connection
+6. Launch connection  
 `roslaunch ur_modern_driver robot_ip:=10.253.0.51`
 
-7. Test command
+7. Test command  
 `rosrun ur_modern_driver test_move.py`
 ******PLS MAKE SURE THE ARM IS CLEAR BEFORE MOVING
 
