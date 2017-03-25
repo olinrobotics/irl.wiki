@@ -19,6 +19,8 @@
 * DNS servers > 8.8.8.8
 * Save
 
+* In linux: in Wifi menu, go to Edit Connections, add the above information under IPv4 Settings
+
 5. Connection to UR5 through direct ethernet connection  
 
 6. Launch connection  
