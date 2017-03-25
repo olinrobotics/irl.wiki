@@ -24,7 +24,7 @@
 5. Connection to UR5 through direct ethernet connection  
 
 6. Launch connection  
-`roslaunch ur_modern_driver robot_ip:=10.253.0.51`
+`roslaunch ur_modern_driver ur5_bringup.launch robot_ip:=10.253.0.51`
 
 7. Test command  
 `rosrun ur_modern_driver test_move.py`
