@@ -6,9 +6,14 @@
 * `catkin_make` to install it
 
 3. Open port 50001 for communication with robot  
-`sudo ufw enable 50001`
+```
+sudo ufw enable 50001/tcp
+sudo ufw disable
+sudo ufw enable
+```
 
-4. Setup a custom wired network for the UR5 robot communication  
+4. Setup a custom wired network for the UR5 robot communication. This is located in the Wifi menu, go to Edit Connections, add the below information under IPv4 Settings
+
 * Edit Connections
 * Add
 * Ethernet
@@ -19,14 +24,22 @@
 * DNS servers > 8.8.8.8
 * Save
 
-* In linux: in Wifi menu, go to Edit Connections, add the above information under IPv4 Settings
-
 5. Connection to UR5 through direct ethernet connection  
 
 6. Launch connection  
 `roslaunch ur_modern_driver ur5_bringup.launch robot_ip:=10.253.0.51`
 
 7. Test command  
-`rosrun ur_modern_driver test_move.py`
-******PLS MAKE SURE THE ARM IS CLEAR BEFORE MOVING
+`rosrun ur_modern_driver test_move.py`  
+**PLEASE MAKE SURE THE ARM IS CLEAR BEFORE MOVING**
 
+
+
+***
+
+
+To enable debug message output to the terminal window:  
+http://wiki.ros.org/rosconsole#Configuration
+
+If you can't connect to the robot, check if you're in the correct groups:  
+`usermod -a -G dialout,tty $USER`
