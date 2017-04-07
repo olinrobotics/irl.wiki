@@ -68,4 +68,4 @@ If there are more no pluses or minuses, it checks for multiplication and divisio
 * [MNIST Data Set](http://yann.lecun.com/exdb/mnist/)
 
 
-*This Github page is currently under construction. Last edited on 2/25/17 by [C.Novak](https://github.com/ConnorNovak)*
+*This Github page is currently under construction. Last edited on 4/7/17 by [H.Kolano](https://github.com/hkolano)
