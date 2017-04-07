@@ -1,4 +1,4 @@
-#Math Problem Solving
+# Math Problem Solving
 
 ### Description
 <p>Edwin's Mathem Problem Solving code gives Edwin the capability to read a math problem, solve it, and write the answer in the proper position. This project aims to make Edwin more organic by slowing down his problem solving and showing more of the steps, so to speak. Additionally, the angle of "Edwin does your homework" is appealing for demos.</p>
@@ -36,24 +36,32 @@ l and 1
 ##### 2.3 Solving Algebra
 
 Whereas a function for evaluating mathematical expressions is built into Python, a function for solving an algebraic expression is not. Python can not inherently solve 'x+1=2', let alone something more complicated like '(x+2)/3=1'. How Edwin will approach this problem is to break the equation into a tree based on the order of operations, and then solve it segment by segment until only the variable is left. For a simple expression like x+1, the tree would look like this:  
-     \+  
+     +  
     / \  
    x   1  
 For a more complicated expression, such as 3x+1, the nodes must follow the order of operations:
-     \+  
+     +  
     / \  
-   \*   1   
+   *   1   
   / \  
  3   x     
 Unless parentheses are involved, such as in (x+2)/3:
      /
     / \
-   \+   3 
+   +   3 
   / \
  x   2
 
 ###### 2.3.1 Building the Tree
-###### 2.3.2 Solving the Tree
+
+At the most basic level, building the tree is a simple idea. Find the next operator in the reverse order of operations, and create a node at that operator. 
+
+As a first step, it would check if there are any minuses or pluses. If there are, it finds the rightmost one and divides the equation into two parts at the operator. The tree is stored as a tuple with three parts: (operator, left side, right side). For example, the equation 3x+1 would become (+, 3x, 1). This process is recursive; it repeats itself for the second and third element of this tuple until there are no more operators. 
+
+If there are more no pluses or minuses, it checks for multiplication and division. If there were any minuses or pluses in the previous iteration, this element would be inside a tuple, creating a tuple inside of a tuple. For this example, the tree would become like so: (+, (*, 3, x), 1). After it has found all of those, it moves on to exponents. The process repeats until there are no more operators in the second or third elements of any tuple. 
+
+###### 2.3.2 Special Case: Parentheses 
+###### 2.3.3 Solving the Tree
 
 ### Links
 * Math Programming article: [K Nearest Neighbors and Handwritten Data Classification] (https://jeremykun.com/2012/08/26/k-nearest-neighbors-and-handwritten-digit-classification/)
