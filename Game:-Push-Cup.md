@@ -1,4 +1,5 @@
 #Push Cup Game
+Location: edwin/scripts/Interactions/PlayPushCup.py
 
 ### Description
 <p>Push Cup is a simple game designed by Connor Novak during the Fall 2016
