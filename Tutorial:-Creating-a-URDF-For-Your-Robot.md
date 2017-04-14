@@ -9,6 +9,8 @@
 
 URDF Files are an important component in ROS architecture, because it provides a standardized format to let all of the generic packages know how your robot is configured, what its constraints are, etc.
 
+### Workflow
+
 In a high level, the workflow below will let you generate a URDF file:
 
 - Install the Plugin
