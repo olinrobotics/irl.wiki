@@ -27,6 +27,8 @@ In a high level, the workflow below will let you generate a URDF file:
 
 For a more detailed description, just navigate to the links below:
 
+### Links
+
 [Primary Link](http://wiki.ros.org/sw_urdf_exporter) for the Solidworks Plugin
 
 [Supplementary Link](http://blogs.solidworks.com/teacher/wp-content/uploads/sites/3/WPI-Robotics-SolidWorks-to-Gazebo.pdf) for using the Plugin; much more exhaustive, in many ways -- includes gotchas.
