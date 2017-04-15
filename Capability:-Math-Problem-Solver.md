@@ -66,8 +66,11 @@ The code deals with parenthesis by replacing the expression inside with a placeh
 It can do this with multiple parenthesis because there is a counter that keeps track of which open parenthesis go with which close parenthesis. The counter starts at 1 when it hits an open parenthesis. Then, it works along the expression until it finds another parenthesis. If it finds another parenthesis, it adds 1 if it is an open, and subtracts one if it is a close; therefore, when the counter is 0, that is the matching close parenthesis to the given open parenthesis. 
 
 Nested parenthesis might store placeholder variables in their expression. With an expression like ((1+x)/2)\*3, a placeholder variable 'p' would first be given to 1+x, the inner parenthesis. Then it would assign a placeholder variable 'q' to the value p/2. The parsed expression looks like q\*3. To make a tree, it goes through these stages: 
+
 (\*, q, 3)
+
 (\*, (/, p, 2), 3)
+
 (\*, (/, (+, 1, x), 2), 3)
 
 ##### 2.2.3 Solving the Tree
