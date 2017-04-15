@@ -34,8 +34,8 @@ Edge cases:
 o and 0
 l and 1
 ^ vs **?
-#### 2.2 Determining the Problem
-#### 2.3 Solving Algebra
+
+#### 2.2 Solving Algebra
 
 Whereas a function for evaluating mathematical expressions is built into Python, a function for solving an algebraic expression is not. Python can not inherently solve 'x+1=2', let alone something more complicated like '(x+2)/3=1'. How Edwin will approach this problem is to break the equation into a tree based on the order of operations, and then solve it segment by segment until only the variable is left. For a simple expression like x+1, the tree would look like this:  
 
@@ -49,7 +49,7 @@ Unless parentheses are involved, such as in (x+2)/3:
 
 ![](https://github.com/olinrobotics/edwin/blob/master/images/-x-2-div3tree.png "tree for (x+2)/3")
 
-##### 2.3.1 Building the Tree
+##### 2.2.1 Building the Tree
 
 At the most basic level, building the tree is a simple idea. Find the next operator in the reverse order of operations, and create a node at that operator. 
 
@@ -57,8 +57,20 @@ As a first step, it would check if there are any minuses or pluses. If there are
 
 If there are more no pluses or minuses, it checks for multiplication and division. If there were any minuses or pluses in the previous iteration, this element would be inside a tuple, creating a tuple inside of a tuple. For this example, the tree would become like so: (+, (\*, 3, x), 1). After it has found all of those, it moves on to exponents. The process repeats until there are no more operators in the second or third elements of any tuple. Thereby an equation like 1/2+3x^2-6 would make a tree like so: (-, (+, (/, 1, 2), (\*, 3, (^, x, 2))), 6).  
 
-##### 2.3.2 Special Case: Parentheses 
-##### 2.3.3 Solving the Tree
+##### 2.2.2 Special Case: Parentheses 
+
+Parenthesis cannot be handled the same as a normal operation. If an operation is in parenthesis, regardless of where it is in the order of operations, it would hypothetically go first. Therefore, the code must check for instances of parenthesis to properly build a tree. 
+
+The code deals with parenthesis by replacing the expression inside with a placeholder variable. In the previous example (x+2)/3, the code would see that there is a parenthesis. It would then choose a placeholder variable, such as 'p' or 'q' and replace the expression with that placeholder. Thereby the new equation is p/3. It then stores 'p' as a key in a dictionary with 'x+2' as the value, so that it can be retrieved when it is needed again. The code then makes the rest of the equation into a tree: (/, p, 3). Once the placeholder variable is by itself, the code makes the parenthesis expression into a tree: (+, x, 2), and replaces the placeholder variable with it to create the correct tree: (/, (+, x, 2), 3). 
+
+It can do this with multiple parenthesis because there is a counter that keeps track of which open parenthesis go with which close parenthesis. The counter starts at 1 when it hits an open parenthesis. Then, it works along the expression until it finds another parenthesis. If it finds another parenthesis, it adds 1 if it is an open, and subtracts one if it is a close; therefore, when the counter is 0, that is the matching close parenthesis to the given open parenthesis. 
+
+Nested parenthesis might store placeholder variables in their expression. With an expression like ((1+x)/2)\*3, a placeholder variable 'p' would first be given to 1+x, the inner parenthesis. Then it would assign a placeholder variable 'q' to the value p/2. The parsed expression looks like q\*3. To make a tree, it goes through these stages: 
+(\*, q, 3)
+(\*, (/, p, 2), 3)
+(\*, (/, (+, 1, x), 2), 3)
+
+##### 2.2.3 Solving the Tree
 
 Once a tree has been built from both sides, solving is relatively easy. The code takes the outermost node (operation) from the variable side and applies the opposite to the side without the variable. For example, if the full equation was 3x+1=7, the tree for the variable side would be (+, (\*, 3, x), 1) and the tree for the non-variable side would simply be 7. The code would take the outermost node, '+', and apply the opposite of that operation to the other side. So the variable side tree would become (\*, 3, x), or 3\*x, and the non-variable side tree would become (-, 7, 1), or 7-1. The code changes the tree into a string each time, and solves for that string. Thereby, it realizes that 7-1 is 6, and changes the tree to be 6 instead of (-, 7, 1). It repeats the same process again, this time taking the multiplication from the variable side and applying division to the non-variable side. The variable tree changes from (\*, 3, x) to x, and the non-variable tree changes from 6 to (/, 6, 3), which it then solves to be 2. Finally it sees that the variable is by itself on one side and comes to the conclusion that x=2. 
 
