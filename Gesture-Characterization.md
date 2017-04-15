@@ -4,9 +4,9 @@ Gesture characterization is a script that enables Edwin to interact with a user 
 One of the applications of this gesture characterization is for a game of Simon Says where Edwin is Simon. Using this script, Edwin can determine whether the user is correctly executing the command of Simon when they have a command with "Simon says". 
 
 #### Tool Used:
- Ubuntu 14.04
- ROS-indigo
- Python
+ * Ubuntu 14.04
+ * ROS-indigo
+ * Python
 
 #### Technical Discussion: 
 We used K-nearest neighbour as our machine learning algorithm. Before we start, every skeleton is moved so that its neck is on the origin. By doing that, we eliminate the spatial differences that can cause inaccuracy. We then take the x,y,z coordinates of each skeleton points as our features. After training the model with gesture samples, Edwin will be able to predict any future gesture inputs.
