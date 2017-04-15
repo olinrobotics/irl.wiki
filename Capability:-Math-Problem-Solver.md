@@ -41,23 +41,23 @@ Whereas a function for evaluating mathematical expressions is built into Python,
 ![alt-text](https://github.com/olinrobotics/edwin/blob/master/images/x-1tree.png "tree for x+1")
 
 For a more complicated expression, such as 3x+1, the nodes must follow the order of operations:
-
 ![](https://github.com/olinrobotics/edwin/blob/master/images/3x-1tree.png "tree for 3x+1")
   
 Unless parentheses are involved, such as in (x+2)/3:
-
 ![](https://github.com/olinrobotics/edwin/blob/master/images/-x-2-div3tree.png "tree for (x+2)/3")
 
 ##### 2.3.1 Building the Tree
 
 At the most basic level, building the tree is a simple idea. Find the next operator in the reverse order of operations, and create a node at that operator. 
 
-As a first step, it would check if there are any minuses or pluses. If there are, it finds the rightmost one and divides the equation into two parts at the operator. The tree is stored as a tuple with three parts: (operator, left side, right side). For example, the equation 3x+1 would become (+, 3x, 1). This process is recursive; it repeats itself for the second and third element of this tuple until there are no more operators. 
+As a first step, it would check if there are any minuses or pluses. If there are, it finds the rightmost one (order of operations goes left-to-right, so it must solve right-to-left) and divides the equation into two parts at the operator. The tree is stored as a tuple with three parts: (operator, left side, right side). For example, the equation 3x+1 would become (+, 3x, 1). This process is recursive; it repeats itself for the second and third element of this tuple until there are no more operators. 
 
-If there are more no pluses or minuses, it checks for multiplication and division. If there were any minuses or pluses in the previous iteration, this element would be inside a tuple, creating a tuple inside of a tuple. For this example, the tree would become like so: (+, (*, 3, x), 1). After it has found all of those, it moves on to exponents. The process repeats until there are no more operators in the second or third elements of any tuple. 
+If there are more no pluses or minuses, it checks for multiplication and division. If there were any minuses or pluses in the previous iteration, this element would be inside a tuple, creating a tuple inside of a tuple. For this example, the tree would become like so: (+, (*, 3, x), 1). After it has found all of those, it moves on to exponents. The process repeats until there are no more operators in the second or third elements of any tuple. Thereby an equation like 1/2+3x^2-6 would make a tree like so: (-, (+, (/, 1, 2), (*, 3, (^, x, 2))), 6).  
 
 ##### 2.3.2 Special Case: Parentheses 
 ##### 2.3.3 Solving the Tree
+
+Once a tree has been built from both sides, solving is relatively easy. The code takes the outermost node (operation) from the variable side and applies the opposite to the side without the variable. For example, if the full equation was 3x+1=7, the tree for the variable side would be (+, (*, 3, x), 1) and the tree for the non-variable side would simply be 7. The code would take the outermost node, '+', and apply the opposite of that operation to the other side. So the variable side tree would become (*, 3, x), or 3*x, and the non-variable side tree would become (-, 7, 1), or 7-1. The code changes the tree into a string each time, and solves for that string. Thereby, it realizes that 7-1 is 6, and changes the tree to be 6 instead of (-, 7, 1). It repeats the same process again, this time taking the multiplication from the variable side and applying division to the non-variable side. The variable tree changes from (*, 3, x) to x, and the non-variable tree changes from 6 to (/, 6, 3), which it then solves to be 2. Finally it sees that the variable is by itself on one side and comes to the conclusion that x=2. 
 
 ## Links
 * Math Programming article: [K Nearest Neighbors and Handwritten Data Classification] (https://jeremykun.com/2012/08/26/k-nearest-neighbors-and-handwritten-digit-classification/)
