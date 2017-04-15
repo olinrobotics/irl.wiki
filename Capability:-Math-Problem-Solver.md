@@ -38,8 +38,7 @@ l and 1
 ##### 2.3 Solving Algebra
 
 Whereas a function for evaluating mathematical expressions is built into Python, a function for solving an algebraic expression is not. Python can not inherently solve 'x+1=2', let alone something more complicated like '(x+2)/3=1'. How Edwin will approach this problem is to break the equation into a tree based on the order of operations, and then solve it segment by segment until only the variable is left. For a simple expression like x+1, the tree would look like this:  
-![tree for x+1](https://github.com/olinrobotics/edwin/blob/master/images/x%2B1tree.PNG) <!-- .element height="10%" width="10%" -->
-
+![tree for x+1](https://github.com/olinrobotics/edwin/blob/master/images/x%2B1tree.PNG =10x10)
 For a more complicated expression, such as 3x+1, the nodes must follow the order of operations:
      +  
     / \  
