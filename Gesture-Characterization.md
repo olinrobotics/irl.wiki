@@ -7,5 +7,7 @@ One of the applications of this gesture characterization is for a game of Simon 
  Ubuntu 14.04
  Python
 
-#### Step One:
-Created a script that determines whether two points are within a close range of each other.
+#### Technical Discussion: 
+We used K-nearest neighbour as our machine learning algorithm. Before we start, every skeleton is moved so that its neck is on the origin. By doing that, we eliminate the spatial differences that can cause inaccuracy. We then take the x,y,z coordinates of each skeleton points as our features. After training the model with gesture samples, Edwin will be able to predict any future gesture inputs.
+
+In order for Edwin to detect a continuous gesture, we ask the Edwin to detect a few key frames the gesture. If all the frames are present over time, Edwin knows that the player is doing the continuous gesture. 
