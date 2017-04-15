@@ -82,4 +82,4 @@ Once a tree has been built from both sides, solving is relatively easy. The code
 * [MNIST Data Set](http://yann.lecun.com/exdb/mnist/)
 
 
-*This Github page is currently under construction. Last edited on 4/7/17 by [H.Kolano](https://github.com/hkolano)
+*This Github page is currently under construction. Last edited on 4/15/17 by [H.Kolano](https://github.com/hkolano)
