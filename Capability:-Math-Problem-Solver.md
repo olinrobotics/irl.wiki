@@ -30,10 +30,12 @@ When defining symbols through individual contours, certain symbols are impossibl
 After a string of digits is received from Part 1, there is a calculator part of the program that parses and solves whatever expression is given to it. 
 
 #### 2.1 Parsing for Sense
-Edge cases:
-o and 0
-l and 1
-^ vs **?
+
+First, the program checks that the expression it was given makes sense. If there's anything the program can't handle, like a double operation sign (++), two different variables in an equation (x+y=1), more than one instance of a variable (x^2=x), a non-mathematical character (@, &, $), or a weird variable (l, k, c), then it will not execute the rest of the program. Instead it raises an error and prints what the problem is.
+
+There are a couple other things that the calculator needs to parse first. For instance, for a human it would be obvious that 5x and 5(x) both mean 5*x; however, the program still needs to go in and insert a multiplication sign to understand what that means. Part of the code goes in and puts multiplication signs between variables/parenthesis and their coefficients. Similarly, a caret (^) that would be input by a user needs to be switched to (**) for the calculator to evaluate it. 
+
+Since this program only deals with math, having letters like 'l' or 'o' doesn't make sense. Therefore, the program takes those letters (if the image processing wrongly interprets them) and changes them to the digit or operation most likely to be misrepresented. 
 
 #### 2.2 Solving Algebra
 
