@@ -31,7 +31,7 @@ After a string of digits is received from Part 1, there is a calculator part of 
 
 #### 2.1 Parsing for Sense
 
-First, the program checks that the expression it was given makes sense. If there's anything the program can't handle, like a double operation sign (++), two different variables in an equation (x+y=1), more than one instance of a variable (x^2=x), a non-mathematical character (@, &, $), or a weird variable (l, k, c), then it will not execute the rest of the program. Instead it raises an error and prints what the problem is.
+First, the program checks that the expression it was given makes sense. If there's anything the program can't handle, like a double operation sign (++), two different variables in an equation (x+y=1), more than one instance of a variable (x^2=x), a non-mathematical character (@, &, $), or a weird variable (v, k, c), then it will not execute the rest of the program. Instead it raises an error and prints what the problem is.
 
 There are a couple other things that the calculator needs to parse first. For instance, for a human it would be obvious that 5x and 5(x) both mean 5*x; however, the program still needs to go in and insert a multiplication sign to understand what that means. Part of the code goes in and puts multiplication signs between variables/parenthesis and their coefficients. Similarly, a caret (^) that would be input by a user needs to be switched to (**) for the calculator to evaluate it. 
 
