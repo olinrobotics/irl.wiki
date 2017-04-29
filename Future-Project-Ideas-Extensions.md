@@ -1,0 +1,4 @@
+Edwin as a platform has a lot of capability and opportunity for future addition. Many of the capabilities created previously can be extended or made more robust, new projects can be implemented, and many other things. The following is a list of possible ideas for future generations of researchers:
+- Make handwriting recognition more robust (explore different classification algorithms beyond SVMS, like K-Nearest-Neighbors and/or Neural Nets)
+- Make handwriting recognition able to read text upside down and at angles
+- Make Edwin able to pick out a piece of paper out of an image, then read the text on the paper
