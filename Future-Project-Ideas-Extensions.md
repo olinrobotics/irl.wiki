@@ -17,6 +17,7 @@ Edwin as a platform has a lot of capability and opportunity for future addition.
   - Explore different classification algorithms beyond SVMS, like K-Nearest-Neighbors and/or Neural Nets
 - Make handwriting recognition able to read text upside down and at angles
 - Make Edwin able to pick out a piece of paper out of an image, then read the text on the paper
+- Make Edwin able to read his own handwriting
 
 ## Sound
 - Smooth out text-to-speech node so Edwin doesn't sound as robotic
