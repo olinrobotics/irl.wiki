@@ -26,3 +26,4 @@ Edwin as a platform has a lot of capability and opportunity for future addition.
 - Use a better STT library to increase recognition accuracy
   - Look at Google STT API
   - Optimize Sphinx through recognition training
+- Create an "edwin_translate" node that will transform sound into a series of beeps
