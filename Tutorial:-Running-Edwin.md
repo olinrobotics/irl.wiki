@@ -4,23 +4,26 @@
 
 [Click here for installation instructions.](install_edwin)
 
-### Startup (Minimal)
+### Startup
 
-Run Edwin with the minimal amount of code necessary to actuate him.
+Run Edwin.
 
   1. Run [roscore](http://wiki.ros.org/roscore) in a new Terminal window.
   2. Press Ctrl-Alt-T to start a new Terminal tab.
-  3. Plug the USB cord into a port on your computer. The connector (pictured below) uses a usb serial connector to connect to the robot. Wait until the green light
-  is blinking slowly.
-  ![Connector](images/USBConnect.jpeg)
-
-  4. Turn Edwin on by flipping the power button on his electronics box to "|". (Pictured below)
+  3. Turn Edwin on by flipping the power button on his electronics box to "|". (Pictured below)
   ![Switch](images/PowerSwitch.jpeg)
 
+
+  4. Plug the USB cord into a port on your computer. The connector (pictured below) uses a usb serial connector 
+  to connect to the robot. Wait until the green light
+  is blinking slowly at one second intervals.
+  ![Connector](images/USBConnect.jpeg)
+
   5. In your new terminal, cd into the scripts folder in the edwin folder
-  6. run `rosrun edwin arm_node.py` to start the arm node
-  7. In a new Terminal window, run `roslaunch edwin robot_minimal.launch` to start peripheral things
-  8. (a) To test functionality, run `rosrun edwin test_arm_pub.py` in a new Terminal window\s\s
+  6. run `rosrun edwin arm_node.py` to start the arm node. Note: if it doesn't work the first time, just make another terminal and try again. It'll work eventually. Edwin is old.
+  7. Open another terminal and run 'rosrun edwin create_routes.py'.
+  8. Open another terminal and run 'rosrun edwin arm_behaviors.py'.
+  9. (a) To test functionality, run `rosrun edwin test_arm_pub.py` in a new Terminal window\s\s
      (b) To run code, open a new Terminal window and run your code.\s\s
 
 <p>If you followed 7a, you can now move Edwin to various positions. If you followed
