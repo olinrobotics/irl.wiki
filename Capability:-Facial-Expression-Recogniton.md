@@ -20,8 +20,8 @@ Current process: using K-Means clustering to train a classifier on the Cohn-Kana
 - Theoretical detections: FACS 5-7, 41-46 
 - Actual labels present (at 30 samples): 6, 45
 - Conflicting labels: 45 and 6
-**TODO: split eyes into eyelid movements and movements that affect the eye region** 
-**TODO: train classifiers on _all_ landmarks
+-**TODO: split eyes into eyelid movements and movements that affect the eye region** 
+-**TODO: train classifiers on _all_ landmarks**
 
 
 
