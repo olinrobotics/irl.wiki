@@ -27,5 +27,7 @@ Current process: using K-Means clustering to train a classifier on the Cohn-Kana
 # Current Goals
 1. Fix all conflicting labels
 2. Train classifiers on all landmarks
-
+3. Chain classifiers for facial expression recognition
+4. Create structure for testing accuracy
+5. Test accuracy fo holistic expression classifier (as opposed to through FACS)
 
