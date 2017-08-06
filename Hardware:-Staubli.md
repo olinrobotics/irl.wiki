@@ -10,9 +10,9 @@ IP Address: 192.168.100.1 <br/>
 
 ## Commands
 -`wh`: Shows current joint positions
-- `DO ENABLE POWER`: Enables power to be supplied to the robot
-- `DO DRIVE <joint> <degrees of motion> <percentage of speed>` Note: 
-- `ESTOP`: Estops the robot
+-`DO ENABLE POWER`: Enables power to be supplied to the robot
+-`DO DRIVE <joint> <degrees of motion> <percentage of speed>` Note: 
+-`ESTOP`: Estops the robot
 ## Steps
 - Flipped DIP switches on AWCII to ON-OFF-ON-ON (see Forum discussion link, 11/17/15 message)
   - Results: Upon booting up and following startup basics in Github MITERS documentation then watching RS-232 Port on AWCII controller, received lots of calibration messages
