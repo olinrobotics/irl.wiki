@@ -8,6 +8,8 @@ IP Address: 192.168.100.1 <br/>
 - Maybe pendant is broken? Pendant doesn't activate when arm turns on.
 - Need to plug into the RS232 ports on both the controller box and the AWCII controller. For that, we need female-female adapters for RS-232. ![Pin Diagram for F->F RS232 connector](https://sc01.alicdn.com/kf/HTB1.OYuFVXXXXcaXVXXq6xXFXXXU/200314698/HTB1.OYuFVXXXXcaXVXXq6xXFXXXU.jpg)
 
+## Commands
+-`wh`: Shows current joint positions
 ## Steps
 - Flipped DIP switches on AWCII to ON-OFF-ON-ON (see Forum discussion link, 11/17/15 message)
   - Results: Upon booting up and following startup basics in Github MITERS documentation then watching RS-232 Port on AWCII controller, received lots of calibration messages
@@ -27,6 +29,7 @@ IP Address: 192.168.100.1 <br/>
 - Some MIT stuff ([link](https://github.com/brucebot/VAL3Socket))
 - Forum discussion btw. London Hackspace & UMassLowell ([link](https://groups.google.com/forum/#!topic/london-hack-space-robotics/dxBy8_i0I_Y))
 - Github MITERS documentation ([link](https://github.com/miters/gdmux))
+- Full V+ Language Manual for Staubli ([link](http://www1.adept.com/main/KE/DATA/Archived/FALL_97/ENGLISH/V_LRG.PDF))
 
 *This Github Wiki page under construction* <br/>
 *Connor Novak last edited 17/08/06* <br/>
