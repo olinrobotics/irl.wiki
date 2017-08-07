@@ -1,6 +1,11 @@
 ## Overview
 The Staubli arm is the lab's most powerful and least developed platform. Please do not use unless you are working with Carl Moser or Connor Novak
 
+## Instructions
+1. `ABORT`
+2. `DISABLE DRY.RUN`
+3. `ENABLE POWER`
+
 ## Statistics
 IP Address: 192.168.100.1 <br/>
 
