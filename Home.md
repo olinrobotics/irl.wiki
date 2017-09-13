@@ -5,11 +5,11 @@ The [Olin Robotics Lab](http://olinrobotics.github.io) is working to build a low
 
 ### Handwritten Communication
 
-[![forge_pic](https://github.com/olinrobotics/edwin/blob/master/images/writing_thumbnail.png)](https://www.youtube.com/watch?v=HwmvSCOPStg&index=1&list=PLJM0FO8qEb3wIP3sY_EpJsm3OK1juWhqN)
+[![forge_pic](https://github.com/olinrobotics/irl/blob/gh-pages/images/writing_thumbnail.png)](https://www.youtube.com/watch?v=HwmvSCOPStg&index=1&list=PLJM0FO8qEb3wIP3sY_EpJsm3OK1juWhqN)
 
 ### Object Tracking and Recognization
 
-[![track_pic](https://github.com/olinrobotics/edwin/blob/master/images/track_thumbnail.png)](https://www.youtube.com/watch?v=wFORJR2kNos&list=PLJM0FO8qEb3wIP3sY_EpJsm3OK1juWhqN&index=2)
+[![track_pic](https://github.com/olinrobotics/irl/blob/gh-pages/images/track_thumbnail.png)](https://www.youtube.com/watch?v=wFORJR2kNos&list=PLJM0FO8qEb3wIP3sY_EpJsm3OK1juWhqN&index=2)
 
 ### Push Cup Game
 <p>Push Cup is a simple game played by one human with Edwin, demonstrating
@@ -22,7 +22,7 @@ human.</p> [[Read More|Game:-Push-Cup]]
 
 ### Tic Tac Toe
 
-[![tictactoe_pic](https://github.com/olinrobotics/edwin/blob/master/images/tictactoe_thumbnail.png)](https://www.youtube.com/watch?v=jjyEv3PJ6AQ&index=4&list=PLJM0FO8qEb3wIP3sY_EpJsm3OK1juWhqN&t=31s)
+[![tictactoe_pic](https://github.com/olinrobotics/irl/blob/gh-pages/images/tictactoe_thumbnail.png)](https://www.youtube.com/watch?v=jjyEv3PJ6AQ&index=4&list=PLJM0FO8qEb3wIP3sY_EpJsm3OK1juWhqN&t=31s)
 
 ## Software Architecture
 *Under Construction*
