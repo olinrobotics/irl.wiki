@@ -1,11 +1,23 @@
+This tutorials allows you to set up your environment to use the UR5 arm. It assumes that you have the following things already completed:
+ - Using Ubuntu 16.04 
+ - ROS kinetic installed, catkin_ws set up and in use
+
+Assuming you have the above ready to go, follow these steps:
+
+0. Before anything else, if this is your time doing this, or if your computer has a new paritition of Ubuntu:
+Check if you're in the correct groups:  
+`usermod -a -G dialout,tty $USER`
+
+afterwards logout and log back in, then continue the below steps:
+
 1. Install UR packages   
-`sudo apt-get install ros-indigo-universal-robot`
+`sudo apt-get install ros-kinetc-universal-robot`
 
 2. Install `ur_modern_driver`  
-* Clone [ur_modern_driver](https://github.com/ThomasTimm/ur_modern_driver) into your src folder in ROS workspace
+* Clone [ur_modern_driver](https://github.com/Zagitta/ur_modern_driver) into your src folder in ROS workspace
 * `catkin_make` to install it
 
-3. Open port 50001 for communication with robot  
+3. Open port 50001 for communication with robot. In a terminal:
 ```
 sudo ufw disable
 sudo ufw enable
@@ -17,17 +29,14 @@ sudo ufw allow 50001/tcp
 * Edit Connections
 * Add
 * Ethernet
-* Method > Manual
-* Address > 10.42.0.175
-* Netmask > 255.255.255.0
-* Gateway > 10.42.0.1
-* DNS servers > 10.42.0.1
+* Name the connection something you'll remember
+* Method > Shared with other computers
 * Save
 
 5. Connection to UR5 through direct ethernet connection  
 
 6. Launch connection  
-`roslaunch ur_modern_driver ur5_bringup.launch robot_ip:=10.253.0.51`
+`roslaunch ur_modern_driver ur5_bringup.launch robot_ip:=10.42.0.175`
 
 7. Test command  
 `rosrun ur_modern_driver test_move.py`  
@@ -41,5 +50,6 @@ sudo ufw allow 50001/tcp
 To enable debug message output to the terminal window:  
 http://wiki.ros.org/rosconsole#Configuration
 
-If you can't connect to the robot, check if you're in the correct groups:  
-`usermod -a -G dialout,tty $USER`
+If you need help, come find Kevin Zhang
+kevin.zhang@students.olin.edu
+
