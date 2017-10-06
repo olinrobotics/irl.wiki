@@ -23,8 +23,7 @@ If the above are ready to go, then follow these steps:
 
 5. Assuming that all of the above ran with no problems/errors (no red walls of text or errors), then you're good to go! You can now either begin controller testing, or run your own scripts which can communicate with the arm now.
 
-If you need help on how to use ROS with your code to make the arms move, [check out this script]
-(https://github.com/olinrobotics/irl/blob/master/edwin_legacy/_oldInteractions/SimonSays.py)
+If you need help on how to use ROS with your code to make the arms move, [check out this script](https://github.com/olinrobotics/irl/blob/master/edwin_legacy/_oldInteractions/SimonSays.py)
 It's fairly large and complex, but if contains everything you need to know about how to make your code work with the arms. If you can understand the initialization (near top), the check_for_completion() method (below initialization), and the publishes (throughout the script), then you can make your own script!
 
 The Dino Arms use a Service/Client model internally in the actuation suite, and externally communicating with other files they use a Publisher/Subscriber model. In this way you can make sure you send all your commands as fast as you can, but the Arms make sure that all your commands are executed in order and without drops.
