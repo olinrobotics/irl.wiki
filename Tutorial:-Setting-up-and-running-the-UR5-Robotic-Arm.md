@@ -8,7 +8,7 @@ Assuming you have the above ready to go, follow these steps:
 Check if you're in the correct groups:  
 `usermod -a -G dialout,tty $USER`
 
-afterwards MAKE SURE TO LOG OUT and LOG BACK IN, then continue the below steps:
+If you completed step 0, then MAKE SURE TO LOG OUT and LOG BACK IN (one time thing), then continue the below steps:
 
 1. Install UR packages   
 `sudo apt-get install ros-kinetc-universal-robot`
