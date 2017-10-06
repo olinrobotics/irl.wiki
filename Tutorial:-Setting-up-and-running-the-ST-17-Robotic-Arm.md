@@ -9,17 +9,17 @@ If the above are ready to go, then follow these steps:
 
 1. Make sure the IRL repository is up to date
 * You always want to be using the latest code when using the arm, except for certain circumstances. 
-* Use 'git merge master' on your branch to get the latest code from master, which is considered the most stable branch
-* 'catkin_make' in your catkin_ws to make sure your ROS is using the most update to C code that's in your IRL repository
+* Use `git merge master` on your branch to get the latest code from master, which is considered the most stable branch
+* `catkin_make` in your catkin_ws to make sure your ROS is using the most update to C code that's in your IRL repository
 
 2. Open a terminal and start the arm
-* This is done with 'rosrun irl arm_node.py'
+* This is done with `rosrun irl arm_node.py`
 
 3. Open another terminal and start the arm's route database
-* This is done with 'rosrun irl create_routes.py'
+* This is done with `rosrun irl create_routes.py`
 
 4. Open another terminal and start the arm's behavior database
-* This is done with 'rosrun irl arm_behaviors.py'
+* This is done with `rosrun irl arm_behaviors.py`
 
 5. Assuming that all of the above ran with no problems/errors (no red walls of text or errors), then you're good to go! You can now either begin controller testing, or run your own scripts which can communicate with the arm now.
 
@@ -33,6 +33,6 @@ To make your own behaviors/routes for running, understand that Edwin (the ST17) 
 
 --------------
 For testing purposes, you can, in addition to the above nodes running, also run:
-'rosrun irl test_arm_pub.py'
+`rosrun irl test_arm_pub.py`
 This will open up a GUI, in which you can actuate the arm in any way you want using any of its possible movement types. Feel free to play around with it, and also use it for making your own routes/behaviors.
        
