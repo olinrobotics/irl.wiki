@@ -7,9 +7,9 @@
 
 3. Open port 50001 for communication with robot  
 ```
-sudo ufw enable 50001/tcp
 sudo ufw disable
 sudo ufw enable
+sudo ufw allow 50001/tcp
 ```
 
 4. Setup a custom wired network for the UR5 robot communication. This is located in the Wifi menu, go to Edit Connections, add the below information under IPv4 Settings
@@ -18,10 +18,10 @@ sudo ufw enable
 * Add
 * Ethernet
 * Method > Manual
-* Address > 10.253.0.52
+* Address > 10.42.0.175
 * Netmask > 255.255.255.0
-* Gateway > 10.253.0.1
-* DNS servers > 8.8.8.8
+* Gateway > 10.42.0.1
+* DNS servers > 10.42.0.1
 * Save
 
 5. Connection to UR5 through direct ethernet connection  
