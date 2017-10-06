@@ -16,11 +16,9 @@ If the above are ready to go, then follow these steps:
    * Press Ctrl-Alt-T to start a new Terminal tab.
    * Turn Edwin on by flipping the power button on his electronics box to "|". (Pictured below)
   ![Switch](images/PowerSwitch.jpeg)
-
-
-  * Plug the USB cord into a port on your computer. The connector (pictured below) uses a usb serial connector 
-  to connect to the robot. Wait until the green light
-  is blinking slowly at one second intervals.
+   * Plug the USB cord into a port on your computer. The connector (pictured below) uses a usb serial connector 
+   to connect to the robot. Wait until the green light
+   is blinking slowly at one second intervals.
   ![Connector](images/USBConnect.jpeg)
 
 2. Open a terminal and start the arm
