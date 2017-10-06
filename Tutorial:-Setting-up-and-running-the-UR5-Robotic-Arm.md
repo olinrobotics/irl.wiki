@@ -15,7 +15,7 @@ afterwards logout and log back in, then continue the below steps:
 
 2. Install `ur_modern_driver`  
 * Clone [ur_modern_driver](https://github.com/Zagitta/ur_modern_driver) into your src folder in ROS workspace
-* Go to the folder `ur_modern_driver/include/ur_modern_driver/ur/` and find the `factory.h' script. In this script, around line 95 and 113, you'll see two conditionals about minor_versions. They currently say `minor_version_ < 3`. Change the 3's to 2's. Save the file.
+* Go to the folder `ur_modern_driver/include/ur_modern_driver/ur/` and find the `factory.h` script. In this script, around line 95 and 113, you'll see two conditionals about minor_versions. They currently say `minor_version_ < 3`. Change the 3's to 2's. Save the file.
 * `catkin_make` to install it
 
 3. Open port 50001 for communication with robot. In a terminal:
