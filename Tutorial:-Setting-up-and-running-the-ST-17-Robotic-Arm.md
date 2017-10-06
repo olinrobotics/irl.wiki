@@ -13,8 +13,8 @@ If the above are ready to go, then follow these steps:
 * `catkin_make` in your catkin_ws to make sure your ROS is using the most update to C code that's in your IRL repository
 
 1. Run `roscore` in a new Terminal window.
-   *Press Ctrl-Alt-T to start a new Terminal tab.
-   *Turn Edwin on by flipping the power button on his electronics box to "|". (Pictured below)
+   * Press Ctrl-Alt-T to start a new Terminal tab.
+   * Turn Edwin on by flipping the power button on his electronics box to "|". (Pictured below)
   ![Switch](images/PowerSwitch.jpeg)
 
 
