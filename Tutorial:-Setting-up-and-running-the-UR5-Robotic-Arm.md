@@ -11,11 +11,7 @@ Check if you're in the correct groups:
 If you completed step 0, then MAKE SURE TO LOG OUT and LOG BACK IN (one time thing), then continue the below steps:
 
 1. Install UR packages   
-`sudo apt-get install ros-kinetc-universal-robot`
-
-and 
-
-`sudo apt-get install ros-kinetic-ur-driver`
+`sudo apt-get install ros-kinetc-universal-robot` and `sudo apt-get install ros-kinetic-ur-driver`
 
 2. Install `ur_modern_driver`  
 * Clone [ur_modern_driver](https://github.com/Zagitta/ur_modern_driver) into your src folder in ROS workspace
