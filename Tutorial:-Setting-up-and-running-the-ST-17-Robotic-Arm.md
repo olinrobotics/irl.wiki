@@ -12,6 +12,17 @@ If the above are ready to go, then follow these steps:
 * Use `git merge master` on your branch to get the latest code from master, which is considered the most stable branch
 * `catkin_make` in your catkin_ws to make sure your ROS is using the most update to C code that's in your IRL repository
 
+ 1. Run `roscore` in a new Terminal window.
+   *Press Ctrl-Alt-T to start a new Terminal tab.
+   *Turn Edwin on by flipping the power button on his electronics box to "|". (Pictured below)
+  ![Switch](images/PowerSwitch.jpeg)
+
+
+  * Plug the USB cord into a port on your computer. The connector (pictured below) uses a usb serial connector 
+  to connect to the robot. Wait until the green light
+  is blinking slowly at one second intervals.
+  ![Connector](images/USBConnect.jpeg)
+
 2. Open a terminal and start the arm
 * This is done with `rosrun irl arm_node.py`
 
