@@ -7,12 +7,12 @@ This tutorial will set up your environment to be able to run the ST-17 Robotic A
 
 If the above are ready to go, then follow these steps:
 
-1. Make sure the IRL repository is up to date
+0. Make sure the IRL repository is up to date
 * You always want to be using the latest code when using the arm, except for certain circumstances. 
 * Use `git merge master` on your branch to get the latest code from master, which is considered the most stable branch
 * `catkin_make` in your catkin_ws to make sure your ROS is using the most update to C code that's in your IRL repository
 
- 1. Run `roscore` in a new Terminal window.
+1. Run `roscore` in a new Terminal window.
    *Press Ctrl-Alt-T to start a new Terminal tab.
    *Turn Edwin on by flipping the power button on his electronics box to "|". (Pictured below)
   ![Switch](images/PowerSwitch.jpeg)
