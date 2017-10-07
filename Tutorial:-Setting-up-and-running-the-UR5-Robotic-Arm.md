@@ -6,12 +6,12 @@ Assuming you have the above ready to go, follow these steps:
 
 0. Before anything else, if this is your time doing this, or if your computer has a new paritition of Ubuntu:
 Check if you're in the correct groups:  
-`usermod -a -G dialout,tty $USER`
+`sudo usermod -a -G dialout,tty $USER`
 
 If you completed step 0, then MAKE SURE TO LOG OUT and LOG BACK IN (one time thing), then continue the below steps:
 
 1. Install UR packages   
-`sudo apt-get install ros-kinetc-universal-robot` and `sudo apt-get install ros-kinetic-ur-driver`
+`sudo apt-get install ros-kinetic-universal-robot` and `sudo apt-get install ros-kinetic-ur-driver`
 
 2. Install `ur_modern_driver`  
 * Clone [ur_modern_driver](https://github.com/Zagitta/ur_modern_driver) into your src folder in ROS workspace
