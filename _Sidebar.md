@@ -1,6 +1,6 @@
 1. Tutorial: Setup and Installation
 - [ROS](/olinrobotics/irl/wiki/Tutorial:-ROS)
-- [UR5](/olinrobotics/irl/wiki/Tutorial:-Setting-up-and-running-the-ST-17-Robotic-Arm)
+- [UR5](/olinrobotics/irl/wiki/Tutorial:-Setting-up-and-running-the-UR5-Robotic-Arm)
 - [STR17](/olinrobotics/irl/wiki/Tutorial:-Setting-up-and-running-the-ST-17-Robotic-Arm)
 
 2. Tutorial: Motion in ROS
