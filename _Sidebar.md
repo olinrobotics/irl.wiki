@@ -12,6 +12,7 @@
 - [MoveIt](/olinrobotics/irl/wiki/Tutorial:-Configuring-MoveIt!-for-Your-Robot)
 - [MoveGroup](/olinrobotics/irl/wiki/Tutorial:-Using-Move-Group)
 - [IKFast](/olinrobotics/irl/wiki/Tutorial:Creating-A-Custom-IKFast-Plugin)
+- [ros-control](/olinrobotics/irl/wiki/Tutorial:Creating-A-Custom-IKFast-Plugin)
 
 4. Tutorial: Speech To Text
 - [STT](/olinrobotics/irl/wiki/Tutorial:-Speech-To-Text)
