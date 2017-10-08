@@ -1,4 +1,4 @@
-See [here](http://www.google.com) for github basics.
+This document is mainly about setting up GitHub. See [here](http://www.google.com) for GitHub basics.
 Since setting up ssh makes interventions easier, we recommend you to setup ssh keys on your machine.
 
 # SSH Setup
