@@ -41,7 +41,7 @@ However, in most cases (i.e. new to setting up the environment), you'll be setti
 
 [Link](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/)
 
-1. Generate the key by running the command below in the terminal:
+1. Generate the key by running the command below in the terminal (**Do not copy-past the below script directly**):
 
 	```bash
 	ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
