@@ -10,9 +10,9 @@ If the above are ready to go, then follow these steps:
 0. Make sure the IRL repository is up to date
 * You always want to be using the latest code when using the arm, except for certain circumstances. 
 * Use `git merge master` on your branch to get the latest code from master, which is considered the most stable branch
-* Build your workspace to make sure your ROS is using the most update to C code that's in your IRL repository:
+* Build your workspace with `catkin_make -C ~/catkin_ws` to make sure your ROS is using the most update to C code that's in your IRL repository
 
-```catkin_make -C ~/catkin_ws```
+
 
 ## Hardware Check
 
