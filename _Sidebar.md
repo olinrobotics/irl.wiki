@@ -1,5 +1,6 @@
 1. Tutorial: Setup and Installation
 - [ROS](/olinrobotics/irl/wiki/Tutorial:-ROS)
+- [Git](/olinrobotics/irl/wiki/Tutorial:-Git)
 - [Dependencies](/olinrobotics/irl/wiki/Tutorial:-Install-Dependencies)
 
 2. Working with the Arms
