@@ -1,8 +1,12 @@
+## Prerequisites
+
 This tutorials allows you to set up your environment to use the UR5 arm. It assumes that you have the following things already completed:
  - Using Ubuntu 16.04 
  - ROS kinetic installed, catkin_ws set up and in use
 
 Assuming you have the above ready to go, follow these steps:
+
+## Permissions
 
 0. Before anything else, if this is your time doing this, or if your computer has a new paritition of Ubuntu:
 Check if you're in the correct groups:  
@@ -38,6 +42,7 @@ sudo ufw allow 50001/tcp
 
 6. Launch connection  
 `roslaunch ur_modern_driver ur5_bringup.launch robot_ip:=10.42.0.175`
+*Check the arm's control panel to verify the robot IP.*
 
 7. Test command  
 `rosrun ur_modern_driver test_move.py`  
