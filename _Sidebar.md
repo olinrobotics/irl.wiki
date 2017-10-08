@@ -4,7 +4,7 @@
 - [Dependencies](/olinrobotics/irl/wiki/Tutorial:-Install-Dependencies)
 
 2. Tutorial: Working with the Arms
-- [STR17](/olinrobotics/irl/wiki/Tutorial:-Setting-up-and-running-the-ST-17-Robotic-Arm)
+- [ST-R17](/olinrobotics/irl/wiki/Tutorial:-Setting-up-and-running-the-ST-17-Robotic-Arm)
 - [UR5](/olinrobotics/irl/wiki/Tutorial:-Setting-up-and-running-the-UR5-Robotic-Arm)
 
 3. Tutorial: Motion in ROS
