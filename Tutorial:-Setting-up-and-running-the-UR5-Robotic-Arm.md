@@ -24,7 +24,7 @@ If you completed step 0, then MAKE SURE TO LOG OUT and LOG BACK IN (one time thi
 * Go to the folder `ur_modern_driver/include/ur_modern_driver/ur/` and find the `factory.h` script. In this script, around line 95 and 113, you'll see two conditionals about minor_versions. They currently say `minor_version_ < 3`. Change the 3's to 2's. Save the file.
 * Go back to the catkin_ws folder and `catkin_make` to install it
 
-## Running the Arm
+## Connecting to the Arm
 
 3. Open port 50001 for communication with robot. In a terminal:
 ```
@@ -43,6 +43,8 @@ sudo ufw allow 50001/tcp
 * Save
 
 5. Connection to UR5 through direct ethernet connection  
+
+## Running the Arm
 
 6. Launch connection  
 ```roslaunch ur_modern_driver ur5_bringup.launch robot_ip:=10.42.0.175```
