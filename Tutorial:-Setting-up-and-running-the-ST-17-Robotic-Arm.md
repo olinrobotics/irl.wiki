@@ -1,8 +1,8 @@
-This tutorial will set up your environment to be able to run the ST-17 Robotic Arm. It assumes that you have the below things already ready to go:
+This tutorial will set up your environment to be able to run the ST-17 Robotic Arm. It assumes that you have all the [dependencies](/olinrobotics/irl/wiki/Tutorial:-Install-Dependencies) setup:
 
  - Using Ubuntu 16.04
- - ROS kinetic installed, catkin_ws ready and in use
- - IRL github repository cloned, and installed (Git clone into src folder of ROS catkin_ws, catkin_make, etc.)
+ - [ROS kinetic](/olinrobotics/irl/wiki/Tutorial:-ROS) installed, catkin_ws ready and in use
+ - [IRL github repository](/olinrobotics/irl/wiki/Tutorial:-Install-Dependencies) cloned, and installed (Git clone into src folder of ROS catkin_ws, catkin_make, etc.)
  - Basic understanding of how the arms work (Publisher, Subscriber, Service, Client, Rostopics, etc.)
 
 If the above are ready to go, then follow these steps:
@@ -10,16 +10,21 @@ If the above are ready to go, then follow these steps:
 0. Make sure the IRL repository is up to date
 * You always want to be using the latest code when using the arm, except for certain circumstances. 
 * Use `git merge master` on your branch to get the latest code from master, which is considered the most stable branch
-* `catkin_make` in your catkin_ws to make sure your ROS is using the most update to C code that's in your IRL repository
+* Build your workspace to make sure your ROS is using the most update to C code that's in your IRL repository:
+
+```catkin_make -C ~/catkin_ws```
+
+## Hardware Check
+
+1. Turn Edwin on by flipping the power button on his electronics box to "|". (Pictured below)
+  ![Switch](images/PowerSwitch.jpeg)
+2. Plug the USB cord into a port on your computer. The connector (pictured below) uses a usb serial connector to connect to the robot. Wait until the green light is blinking slowly at one second intervals.
+  ![Connector](images/USBConnect.jpeg)
+
+## Software Check
 
 1. Run `roscore` in a new Terminal window.
-   * Press Ctrl-Alt-T to start a new Terminal tab.
-   * Turn Edwin on by flipping the power button on his electronics box to "|". (Pictured below)
-  ![Switch](images/PowerSwitch.jpeg)
-   * Plug the USB cord into a port on your computer. The connector (pictured below) uses a usb serial connector 
-   to connect to the robot. Wait until the green light
-   is blinking slowly at one second intervals.
-  ![Connector](images/USBConnect.jpeg)
+* Press Ctrl-Alt-T to start a new Terminal tab.
 
 2. Open a terminal and start the arm
 * This is done with `rosrun irl arm_node.py`
