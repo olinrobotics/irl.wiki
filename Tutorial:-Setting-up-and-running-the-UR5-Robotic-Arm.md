@@ -14,6 +14,8 @@ Check if you're in the correct groups:
 
 If you completed step 0, then MAKE SURE TO LOG OUT and LOG BACK IN (one time thing), then continue the below steps:
 
+## Dependencies + Build
+
 1. Install UR packages   
 `sudo apt-get install ros-kinetic-universal-robot` and `sudo apt-get install ros-kinetic-ur-driver`
 
@@ -21,6 +23,8 @@ If you completed step 0, then MAKE SURE TO LOG OUT and LOG BACK IN (one time thi
 * Clone [ur_modern_driver](https://github.com/Zagitta/ur_modern_driver) into your src folder in ROS workspace
 * Go to the folder `ur_modern_driver/include/ur_modern_driver/ur/` and find the `factory.h` script. In this script, around line 95 and 113, you'll see two conditionals about minor_versions. They currently say `minor_version_ < 3`. Change the 3's to 2's. Save the file.
 * Go back to the catkin_ws folder and `catkin_make` to install it
+
+## Running the Arm
 
 3. Open port 50001 for communication with robot. In a terminal:
 ```
@@ -41,7 +45,7 @@ sudo ufw allow 50001/tcp
 5. Connection to UR5 through direct ethernet connection  
 
 6. Launch connection  
-`roslaunch ur_modern_driver ur5_bringup.launch robot_ip:=10.42.0.175`
+```roslaunch ur_modern_driver ur5_bringup.launch robot_ip:=10.42.0.175```
 **Check the arm's control panel to verify the robot IP**
 
 7. Test command  
