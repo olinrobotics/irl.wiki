@@ -10,8 +10,8 @@
 3. Tutorial: Motion in ROS
 - [URDF](/olinrobotics/irl/wiki/Tutorial:-Creating-a-URDF-For-Your-Robot)
 - [MoveIt](/olinrobotics/irl/wiki/Tutorial:-Configuring-MoveIt!-for-Your-Robot)
-- [MoveGroup](/olinrobotics/irl/wiki/Tutorial:-Using-Move-Group)
 - [IKFast](/olinrobotics/irl/wiki/Tutorial:Creating-A-Custom-IKFast-Plugin)
+- [MoveGroup](/olinrobotics/irl/wiki/Tutorial:-Using-Move-Group)
 - [ros-control](/olinrobotics/irl/wiki/Tutorial:Creating-A-Custom-IKFast-Plugin)
 
 4. Tutorial: Speech To Text
