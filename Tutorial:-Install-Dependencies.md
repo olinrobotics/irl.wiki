@@ -11,6 +11,8 @@ cd ~/catkin_ws/src
 git clone git@github.com:olinrobotics/irl.git
 ```
 
+Note that you need to have setup [Github](/olinrobotics/irl/wiki/Tutorial:-Git) for this step to work.
+
 ### UR5 Arm Dependencies
 
 1. Install [ur_modern_driver](https://github.com/Zagitta/ur_modern_driver):
