@@ -1,6 +1,6 @@
 ## Prerequisites
 
-This tutorial will set up your environment to be able to run the ST-17 Robotic Arm. It assumes that you have all the dependencies setup:
+This tutorial will set up your environment to be able to run the ST-R17 Robotic Arm. It assumes that you have all the dependencies setup:
 
  - Using Ubuntu 16.04
  - [ROS kinetic](/olinrobotics/irl/wiki/Tutorial:-ROS) installed, catkin_ws ready and in use
