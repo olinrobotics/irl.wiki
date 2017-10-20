@@ -57,7 +57,7 @@ Whereas a function for evaluating mathematical expressions is built into Python,
 For a more complicated expression, such as 3x+1, the nodes must follow the order of operations:
 
 ![alt-text](https://github.com/olinrobotics/irl/blob/master/edwin_legacy/Math_Homework/3x%2B1tree.PNG "tree for 3x+1")
-<img src="https://github.com/favicon.ico" width="48">
+<img src="https://github.com/olinrobotics/irl/blob/master/edwin_legacy/Math_Homework/3x%2B1tree.PNG" width="48">
   
 Unless parentheses are involved, such as in (x+2)/3:
 
