@@ -29,13 +29,13 @@ If the above are ready to go, then follow these steps:
 * Press Ctrl-Alt-T to start a new Terminal tab.
 
 2. Open a terminal and start the arm
-* This is done with `rosrun irl arm_node.py`
+* This is done with `rosrun irl edwin_node.py`
 
 3. Open another terminal and start the arm's route database
-* This is done with `rosrun irl create_routes.py`
+* This is done with `rosrun irl edwin_routes.py`
 
 4. Open another terminal and start the arm's behavior database
-* This is done with `rosrun irl arm_behaviors.py`
+* This is done with `rosrun irl edwin_behaviors.py`
 
 5. Assuming that all of the above ran with no problems/errors (no red walls of text or errors), then you're good to go! You can now either begin controller testing, or run your own scripts which can communicate with the arm now.
 
