@@ -21,3 +21,4 @@
 - [OpenCV](/olinrobotics/irl/wiki/Tutorial:-OpenCV)
 
 6. Tutorial: Depth Camera
+- [RealSense Camera](https://github.com/olinrobotics/irl/wiki/Install-ROS-Wrapper-2.0-for-Intel-RealSense-Devices)
