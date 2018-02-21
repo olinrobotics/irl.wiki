@@ -10,7 +10,7 @@ Below are instructions to run ros on the Intel realsense Camera.
 
 Prerequisite: **librealsense**
 
-If not, follow the instructions from [IntelRealSense/librealsense](https://github.com/IntelRealSense/librealsense/blob/development/doc/installation.md) to install librealsense and put it in `~/catkin_ws/src`.
+If not, follow the instructions from [IntelRealSense/librealsense](https://github.com/IntelRealSense/librealsense/blob/development/doc/installation.md) to install librealsense and clone the package to `~/catkin_ws/src`.
 
 **Step 1:** Download Source Code(zip) from [intel-ros/realsense](https://github.com/intel-ros/realsense/releases). Extract this folder in `~/catkin_ws/src`.
 
