@@ -19,3 +19,5 @@
 
 5. Tutorial: OpenCV
 - [OpenCV](/olinrobotics/irl/wiki/Tutorial:-OpenCV)
+
+6. Tutorial: Depth Camera
