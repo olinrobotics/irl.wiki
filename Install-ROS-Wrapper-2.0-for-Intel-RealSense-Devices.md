@@ -44,6 +44,11 @@ d) Run sample code using the camera. To start the camera node in ROS, plug in th
 roslaunch realsense_ros_camera rs_camera.launch
 ```
 
+or 
+```bash
+roslaunch realsense_ros_camera rs_rgbd.launch
+```
+
 This will stream all camera sensors and publish data to appropriate ROS topics.
 
 
