@@ -36,13 +36,16 @@ Checkout Development branch: `git checkout development`
 
 Follow instructions in **Video4Linux backend preparation** section from [IntelRealSense/librealsense](https://github.com/IntelRealSense/librealsense/blob/development/doc/installation.md#video4linux-backend-preparation). (Make sure you are on the development branch.)
 
-c) Run sample code using the camera. To start the camera node in ROS, plug in the camera, then type the following command:
+c) To `roslaunch` the camera, go to `~/catkin_ws/src` and `git clone https://github.com/ros-drivers/rgbd_launch.git `
+
+d) Run sample code using the camera. To start the camera node in ROS, plug in the camera, then type the following command: 
 
 ```bash
 roslaunch realsense_ros_camera rs_camera.launch
 ```
 
 This will stream all camera sensors and publish data to appropriate ROS topics.
+
 
 **References:**
 
