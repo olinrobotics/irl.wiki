@@ -8,7 +8,7 @@ Welcome to the **ROS Wrapper 2.0 Depth Sensing** wiki!
 
 Below are instructions to run ros on the Intel realsense Camera.
 
-**Prerequisite:** Follow the instructions from [IntelRealSense/librealsense](https://github.com/IntelRealSense/librealsense/blob/development/doc/installation.md) to install librealsense and clone the package to `~/catkin_ws/src`.
+**Prerequisite:** Follow the instructions from [IntelRealSense/librealsense](https://github.com/IntelRealSense/librealsense/blob/master/doc/installation.md) to install librealsense and clone the package to `~/catkin_ws/src`.
 
 **Step 1:** Download Source Code (.zip) from [intel-ros/realsense](https://github.com/intel-ros/realsense/releases). Extract this folder in `~/catkin_ws/src`.
 
