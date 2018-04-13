@@ -19,7 +19,7 @@ Below are instructions to run ros on the Intel realsense Camera.
 **Step 4:** Run sample code using the camera. To start the camera node in ROS, plug in the camera, then type the following command: 
 
 ```bash
-roslaunch realsense_ros_camera rs_rgbd.launch
+roslaunch realsense2_camera rs_rgbd.launch
 ```
 
 This will stream all camera sensors and publish data to appropriate ROS topics.
